@@ -10,3 +10,22 @@ Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguid
 
 ![Xampp-descarga](https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG)
 
+Y ahora comenzamos con el proceso de instalación de xampp: 
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp1.PNG?raw=true)
+
+Al haber dado a siguiente nos sale lo siguiente y tenemos que dejar por defecto todas las casillas marcadas como en la siguiente imagen:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp2.PNG?raw=true)
+
+Continuamos dándole a siguiente y tenemos que escoger la carpeta de destino donde quieres que se instale el xampp en este caso en la carpeta C:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp3.PNG?raw=true)
+
+Me surgió un problema que hay que tener en cuenta y es que te pide que la carpeta tiene que estar completamente vacia:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp4.PNG?raw=true)
+
+
+
+
