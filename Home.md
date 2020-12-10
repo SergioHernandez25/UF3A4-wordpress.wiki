@@ -26,6 +26,7 @@ Me surgió un problema que hay que tener en cuenta y es que te pide que la carpe
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp4.PNG?raw=true)
 
+Una vez acabada la instalación del xampp podemos empezar con la instalación del wordpress en local
 
 
 
