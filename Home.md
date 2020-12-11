@@ -4,7 +4,7 @@ Lo primero de todo para que funcione la instalación de wordpress en local, es n
 > 1. PHP v7.4 o superior
 > 1. Apache
 > 1. Mysql v5.6 o superior|mariadb vs 10.1 o superior
-> 1. Http "certificado" + cosas.
+> 1. Http "certificado".
 
 Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la ultima versión disponible.
 
