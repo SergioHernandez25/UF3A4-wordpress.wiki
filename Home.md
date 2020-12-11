@@ -47,4 +47,14 @@ Aquí va un recordatorio en que versión de phpMyAdmin estamos realizando esta i
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress3.PNG?raw=true)
 
-Después de la aclaración y estemos dentro del php  
+Después de la aclaración y estemos dentro del php en la barra le daremos a la base de datos y creamos una nueva:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress4.PNG?raw=true)  
+
+Después le ponemos un nombre en este caso wordpress y el idioma seleccionamos el uft8_general_ci que te recomienda en la guía oficial del wordpress.org y la creamos.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress5.PNG?raw=true)
+
+Después vamos la carpeta donde teníamos descomprimido el wordpress y lo copiamos. 
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress12.PNG?raw=true)
