@@ -58,3 +58,7 @@ Después le ponemos un nombre en este caso wordpress y el idioma seleccionamos e
 Después vamos la carpeta donde teníamos descomprimido el wordpress y lo copiamos. 
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress12.PNG?raw=true)
+
+Luego vamos donde tenemos instalado el xampp en este caso esta en el disco:C xampp, abrimos la carpeta y encontraremos el htdocs y dentro de la carpeta pegamos el wordpress.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress13.PNG?raw=true)
