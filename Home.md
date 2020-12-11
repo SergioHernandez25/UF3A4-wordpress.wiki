@@ -1,17 +1,14 @@
 <H1 align="center"> Proceso de instalación de Wordpress en local </H1>
 Lo primero de todo para que funcione la instalación de wordpress en local, es necesario tener los siguientes requisitos (que lo indica en la pagina oficial de wordpress.org/download) también esta instalación se esta realizando en Windows 10 con una arquitectura x64:
 
-> 1. PHP v7.4 o superior
-> 1. Apache
+> 1. PHP v7.4.13 o superior
+> 1. Apache 2.4.46 
 > 1. Mysql v5.6 o superior|mariadb vs 10.1 o superior
 > 1. Http "certificado".
 
 Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la ultima versión disponible.
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG" width="50%" height="50%">
-</p>
-
+![](https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG)
 
 Y ahora comenzamos con el proceso de instalación de xampp en este caso la versión 7.4.13: 
 
@@ -30,10 +27,7 @@ Me surgió un problema que hay que tener en cuenta y es que te pide que la carpe
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp4.PNG?raw=true)
 
-Una vez acabada la instalación del xampp podemos empezar con la instalación del wordpress en local.
-
-
-Para iniciar la instalación primero tendremos que descargar el wordpress en local y nos iremos a la pagina principal y le daremos en el botón get wordpress:
+Una vez acabada la instalación del xampp podemos empezar con la instalación del wordpress en local. Para iniciar la instalación primero tendremos que descargar el wordpress en local y nos iremos a la pagina principal y le daremos en el botón get wordpress:
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress%20descarga.PNG?raw=true)
 
@@ -43,3 +37,14 @@ Luego vamos a la carpeta donde se ha descargado el archivo y lo descomprimimos:
 
 A continuación en la aplicacion del xampp abrimos el panel de control e iniciamos los dos primeros servicios:
 
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/xampp%20panel%C3%B1.PNG?raw=true)
+
+Después de eso vamos al navegador y escribimos o localhost o 127.0.0.1 que es la red interna de nuestro ordenador y en esa pagina en la barra seleccionamos el phpMyAdmin.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress2.PNG?raw=true)
+
+Aquí va un recordatorio en que versión de phpMyAdmin estamos realizando esta instalación:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress3.PNG?raw=true)
+
+Después de la aclaración y estemos dentro del php  
