@@ -62,3 +62,11 @@ Después vamos la carpeta donde teníamos descomprimido el wordpress y lo copiam
 Luego vamos donde tenemos instalado el xampp en este caso esta en el disco:C xampp, abrimos la carpeta y encontraremos el htdocs y dentro de la carpeta pegamos el wordpress.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress13.PNG?raw=true)
+
+Después de estos pasos ya comienza la instalación del wordpress en local, y para eso en el navegador donde teniamos abierto una pestaña con el localhost, hacemos una nueva y ponemos localhost/wordpress :point_left: aquí se pone el nombre de la carpeta que esta dentro de htdocs y nos saldrá algo parecido a esta pantalla:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress14.PNG?raw=true)
+
+Le damos a vamos a ello! y nos saldrá la siguiente pantalla en este caso he puesto que el nombre de la base de datos sea wordpress, el usuario maestro el root (este no requiere de contraseña), el proveedor en este caso lo dejamos por defecto es decir locahost nuestra maquina física y como empieze el nombre de las tablas se queda también por defecto:
+ 
+ ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress15.PNG?raw=true)
