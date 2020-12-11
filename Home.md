@@ -1,5 +1,5 @@
 <H1 align="center"> Proceso de instalación de Wordpress en local </H1>
-Lo primero de todo para que funcione la instalación de wordpress en local, es necesario tener los siguientes requisitos (que lo indica en la pagina oficial de wordpress.org/download):
+Lo primero de todo para que funcione la instalación de wordpress en local, es necesario tener los siguientes requisitos (que lo indica en la pagina oficial de wordpress.org/download) también esta instalación se esta realizando en Windows 10 con una arquitectura x64:
 
 > 1. PHP v7.4 o superior
 > 1. Apache
@@ -8,9 +8,13 @@ Lo primero de todo para que funcione la instalación de wordpress en local, es n
 
 Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la ultima versión disponible.
 
-![Xampp-descarga](https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG)
+<p align="center">
+<img src="https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG" width="50%" height="50%">
+</p>
 
-Y ahora comenzamos con el proceso de instalación de xampp: 
+
+Y ahora comenzamos con el proceso de instalación de xampp en este caso la versión 7.4.13: 
+
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp1.PNG?raw=true)
 
@@ -26,7 +30,16 @@ Me surgió un problema que hay que tener en cuenta y es que te pide que la carpe
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp4.PNG?raw=true)
 
-Una vez acabada la instalación del xampp podemos empezar con la instalación del wordpress en local
+Una vez acabada la instalación del xampp podemos empezar con la instalación del wordpress en local.
 
 
+Para iniciar la instalación primero tendremos que descargar el wordpress en local y nos iremos a la pagina principal y le daremos en el botón get wordpress:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress%20descarga.PNG?raw=true)
+
+Luego vamos a la carpeta donde se ha descargado el archivo y lo descomprimimos:
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress1.PNG?raw=true)
+
+A continuación en la aplicacion del xampp abrimos el panel de control e iniciamos los dos primeros servicios:
 
