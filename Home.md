@@ -99,15 +99,15 @@ Como podemos en la base de datos dentro de usuarios el tipo de encriptado que us
 
 Back end es cuando inicias sesión en un pagina web situado en el apartado de administracion y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
 
-Frente end es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
+Front end es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
 
-Database 
+Base de datos es un conjunto de datos coherente i accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
 
-htdocs
+htdocs es la carpeta donde guardamos todos los archivos y sitios que utilizemos el PHP y es lo que hace que funcione correctamente con el xampp. Esta situado en disco C/xampp/htddocs.
 
-PHP
+PHP es un código de lenguaje abierto que se utiliza normalmente para el desarrollo web y puede ser incrustado en HTML. Podemos ver mas información en la siguiente url http://localhost/dashboard/phpinfo.php.
 
-phpMyAdmin
+phpMyAdmin es un herramienta escrita en PHP que te ayuda a manejar la administracion de MYSQL. Y esta situada en la siguiente url http://localhost/phpmyadmin/.
 
 Role
 
