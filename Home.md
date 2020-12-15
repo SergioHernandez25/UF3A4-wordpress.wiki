@@ -91,7 +91,7 @@ Y nos direccionaría a esta pagina como se puede ver en la barra donde se ve la 
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress20.PNG?raw=true)
 
-Como podemos en la base de datos dentro de usuarios el tipo de encriptado que usa wordpress es uno que esta bastante cifrado en 
+Como podemos en la base de datos dentro de usuarios el tipo de encriptado que usa wordpress es uno que esta bastante cifrado en MD5 basado en 128 bits y uno de sus usos es comprobar que algún archivo haya sido modificado. 
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress21.PNG?raw=true)
 
