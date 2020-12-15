@@ -97,20 +97,37 @@ Como podemos en la base de datos dentro de usuarios el tipo de encriptado que us
 
 # Glosario:
 
-Back end es cuando inicias sesión en un pagina web situado en el apartado de administracion y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
+### Back end 
 
-Front end es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
+Es cuando inicias sesión en un pagina web situado en el apartado de administracion y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
 
-Base de datos es un conjunto de datos coherente i accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
+### Front end 
 
-htdocs es la carpeta donde guardamos todos los archivos y sitios que utilizemos el PHP y es lo que hace que funcione correctamente con el xampp. Esta situado en disco C/xampp/htddocs.
+Es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
 
-PHP es un código de lenguaje abierto que se utiliza normalmente para el desarrollo web y puede ser incrustado en HTML. Podemos ver mas información en la siguiente url http://localhost/dashboard/phpinfo.php.
+### Base de datos 
 
-phpMyAdmin es un herramienta escrita en PHP que te ayuda a manejar la administración de MYSQL. Y esta situada en la siguiente url http://localhost/phpmyadmin/.
+Es un conjunto de datos coherente i accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
 
-Role es un privilegio otorgado que le permites acceder a tu pagina web con diferentes recursos. Y lo puedes modificar ya sea el tuyo que es administrador cuando creas la pagina o cuando añades uno nuevo y esta situado en http://localhost/wordpress/wp-admin/user-new.php en perfil.
+### htdocs 
 
-web server Es un programa que procesa una aplicación, que realiza conexiones bidireccionales o unidireccionales. 
+Es la carpeta donde guardamos todos los archivos y sitios que utilizemos el PHP y es lo que hace que funcione correctamente con el xampp. Esta situado en disco C/xampp/htddocs.
 
-Widget Es una pequeña aplicacion, que facilita acceso a funciones que frecuentemente usas. Y en wordpress esta situado en http://localhost/wordpress/wp-admin/plugins.php.
+### PHP 
+
+Es un código de lenguaje abierto que se utiliza normalmente para el desarrollo web y puede ser incrustado en HTML. Podemos ver mas información en la siguiente url http://localhost/dashboard/phpinfo.php.
+
+### phpMyAdmin 
+
+Es un herramienta escrita en PHP que te ayuda a manejar la administración de MYSQL. Y esta situada en la siguiente url http://localhost/phpmyadmin/.
+
+### Role 
+
+Es un privilegio otorgado que le permites acceder a tu pagina web con diferentes recursos. Y lo puedes modificar ya sea el tuyo que es administrador cuando creas la pagina o cuando añades uno nuevo y esta situado en http://localhost/wordpress/wp-admin/user-new.php en perfil.
+
+### web server 
+
+Es un programa que procesa una aplicación, que realiza conexiones bidireccionales o unidireccionales. 
+
+### Widget
+Es una pequeña aplicacion, que facilita acceso a funciones que frecuentemente usas. Y en wordpress esta situado en http://localhost/wordpress/wp-admin/plugins.php.
