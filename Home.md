@@ -107,10 +107,10 @@ htdocs es la carpeta donde guardamos todos los archivos y sitios que utilizemos 
 
 PHP es un código de lenguaje abierto que se utiliza normalmente para el desarrollo web y puede ser incrustado en HTML. Podemos ver mas información en la siguiente url http://localhost/dashboard/phpinfo.php.
 
-phpMyAdmin es un herramienta escrita en PHP que te ayuda a manejar la administracion de MYSQL. Y esta situada en la siguiente url http://localhost/phpmyadmin/.
+phpMyAdmin es un herramienta escrita en PHP que te ayuda a manejar la administración de MYSQL. Y esta situada en la siguiente url http://localhost/phpmyadmin/.
 
-Role
+Role es un privilegio otorgado que le permites acceder a tu pagina web con diferentes recursos. Y lo puedes modificar ya sea el tuyo que es administrador cuando creas la pagina o cuando añades uno nuevo y esta situado en http://localhost/wordpress/wp-admin/user-new.php en perfil.
 
-web server
+web server Es un programa que procesa una aplicación, que realiza conexiones bidireccionales o unidireccionales. 
 
-Widget
+Widget Es una pequeña aplicacion, que facilita acceso a funciones que frecuentemente usas. Y en wordpress esta situado en http://localhost/wordpress/wp-admin/plugins.php.
