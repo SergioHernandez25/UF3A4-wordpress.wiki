@@ -82,3 +82,35 @@ A continuación de eso tenemos que realizar como se llamara el domino que tiene 
 Con este paso final por fin se ha instalado el wordpress en local! Unicamente para poder ir al back_end tendríamos que inicar sesión en la pagina con el usuario Admin y su contraseña.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress18.PNG?raw=true) 
+
+Comprobamos que el usuario y la contraseña funciona correctamente.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress18.PNG?raw=true)
+
+Y nos direccionaría a esta pagina como se puede ver en la barra donde se ve la url.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress20.PNG?raw=true)
+
+Como podemos en la base de datos dentro de usuarios el tipo de encriptado que usa wordpress es uno que esta bastante cifrado en 
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress21.PNG?raw=true)
+
+# Glosario:
+
+Back end es cuando inicias sesión en un pagina web situado en el apartado de administracion y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
+
+Frente end es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
+
+Database 
+
+htdocs
+
+PHP
+
+phpMyAdmin
+
+Role
+
+web server
+
+Widget
