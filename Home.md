@@ -81,4 +81,4 @@ A continuación de eso tenemos que realizar como se llamara el domino que tiene 
 
 Con este paso final por fin se ha instalado el wordpress en local! Unicamente para poder ir al back_end tendríamos que inicar sesión en la pagina con el usuario Admin y su contraseña.
 
-![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress17.PNG?raw=true) 
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress18.PNG?raw=true) 
