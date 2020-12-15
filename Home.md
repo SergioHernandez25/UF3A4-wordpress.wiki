@@ -67,6 +67,18 @@ Después de estos pasos ya comienza la instalación del wordpress en local, y pa
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress14.PNG?raw=true)
 
-Le damos a vamos a ello! y nos saldrá la siguiente pantalla en este caso he puesto que el nombre de la base de datos sea wordpress, el usuario maestro el root (este no requiere de contraseña), el proveedor en este caso lo dejamos por defecto es decir locahost nuestra maquina física y como empieze el nombre de las tablas se queda también por defecto:
+Le damos a vamos a ello! y nos saldrá la siguiente pantalla en este caso he puesto que el nombre de la base de datos sea wordpress, el usuario maestro el root (este no requiere de contraseña), el proveedor en este caso lo dejamos por defecto es decir locahost nuestra maquina física y como empiece el nombre de las tablas se queda también por defecto:
  
  ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress15.PNG?raw=true)
+
+Si hemos seguido todos los pasos hasta te tendría que salir un aviso que el que se vera a continuación de que se a realizado correctamente la instalacion.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress16.PNG?raw=true)
+
+A continuación de eso tenemos que realizar como se llamara el domino que tiene que te tener el mismo con la base de datos en este caso Blog_travel para que se puedan enlazar entre si, un usuario que tenga rol de administrador y una contraseña en este caso lo dejaremos en Acc:Admin Pass:Admin y un correo electrónico. 
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress17.PNG?raw=true)
+
+Con este paso final por fin se ha instalado el wordpress en local! Unicamente para poder ir al back_end tendríamos que inicar sesión en la pagina con el usuario Admin y su contraseña.
+
+![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress17.PNG?raw=true) 
