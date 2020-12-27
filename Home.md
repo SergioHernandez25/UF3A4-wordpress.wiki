@@ -6,7 +6,7 @@ Lo primero de todo para que funcione la instalación de wordpress en local, es n
 > 1. Mysql v5.6 o superior|mariadb vs 10.1 o superior
 > 1. Http "certificado".
 
-Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la ultima versión disponible.
+Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la última versión disponible.
 
 ![](https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG)
 
@@ -99,7 +99,7 @@ Como podemos en la base de datos dentro de usuarios el tipo de encriptado que us
 
 ### Back end 
 
-Es cuando inicias sesión en un pagina web situado en el apartado de administracion y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
+Es cuando inicias sesión en un pagina web situado en el apartado de administración y que funcione correctamente. Esta en la url http://localhost/wordpress/wp-admin/index.php
 
 ### Front end 
 
@@ -107,11 +107,11 @@ Es la parte acabada de la pagina web final que ve normalmente el usuario. Esta s
 
 ### Base de datos 
 
-Es un conjunto de datos coherente i accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
+Es un conjunto de datos coherente y accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
 
 ### htdocs 
 
-Es la carpeta donde guardamos todos los archivos y sitios que utilizemos el PHP y es lo que hace que funcione correctamente con el xampp. Esta situado en disco C/xampp/htddocs.
+Es la carpeta donde guardamos todos los archivos y sitios que utilizamos el PHP y es lo que hace que funcione correctamente con el xampp. Esta situado en disco C/xampp/htddocs.
 
 ### PHP 
 
@@ -130,4 +130,4 @@ Es un privilegio otorgado que le permites acceder a tu pagina web con diferentes
 Es un programa que procesa una aplicación, que realiza conexiones bidireccionales o unidireccionales. 
 
 ### Widget
-Es una pequeña aplicacion, que facilita acceso a funciones que frecuentemente usas. Y en wordpress esta situado en http://localhost/wordpress/wp-admin/plugins.php.
+Es una pequeña aplicación, que facilita acceso a funciones que frecuentemente usas. Y en wordpress esta situado en http://localhost/wordpress/wp-admin/plugins.php.
