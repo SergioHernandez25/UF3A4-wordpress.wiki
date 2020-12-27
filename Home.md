@@ -6,7 +6,7 @@ Lo primero de todo para que funcione la instalación de wordpress en local, es n
 > 1. Mysql v5.6 o superior|mariadb vs 10.1 o superior
 > 1. Http "certificado".
 
-Y todo esto con la aplicacion xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la última versión disponible.
+Y todo esto con la aplicación xampp te lo reúne todo en una aplicación. Seguidamente vamos a la pagina oficial de xampp y descargamos la última versión disponible.
 
 ![](https://raw.githubusercontent.com/SergioHernandez25/UF3A4-wordpress/main/Descarga%201.PNG)
 
@@ -23,7 +23,7 @@ Continuamos dándole a siguiente y tenemos que escoger la carpeta de destino don
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp3.PNG?raw=true)
 
-Me surgió un problema que hay que tener en cuenta y es que te pide que la carpeta tiene que estar completamente vacia:
+Me surgió un problema que hay que tener en cuenta y es que te pide que la carpeta tiene que estar completamente vacía:
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/Xampp4.PNG?raw=true)
 
@@ -35,7 +35,7 @@ Luego vamos a la carpeta donde se ha descargado el archivo y lo descomprimimos:
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress1.PNG?raw=true)
 
-A continuación en la aplicacion del xampp abrimos el panel de control e iniciamos los dos primeros servicios:
+A continuación en la aplicación del xampp abrimos el panel de control e iniciamos los dos primeros servicios:
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/xampp%20panel%C3%B1.PNG?raw=true)
 
@@ -63,7 +63,7 @@ Luego vamos donde tenemos instalado el xampp en este caso esta en el disco:C xam
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress13.PNG?raw=true)
 
-Después de estos pasos ya comienza la instalación del wordpress en local, y para eso en el navegador donde teniamos abierto una pestaña con el localhost, hacemos una nueva y ponemos localhost/wordpress :point_left: aquí se pone el nombre de la carpeta que esta dentro de htdocs y nos saldrá algo parecido a esta pantalla:
+Después de estos pasos ya comienza la instalación del wordpress en local, y para eso en el navegador donde teníamos abierto una pestaña con el localhost, hacemos una nueva y ponemos localhost/wordpress :point_left: aquí se pone el nombre de la carpeta que esta dentro de htdocs y nos saldrá algo parecido a esta pantalla:
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress14.PNG?raw=true)
 
@@ -71,7 +71,7 @@ Le damos a vamos a ello! y nos saldrá la siguiente pantalla en este caso he pue
  
  ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress15.PNG?raw=true)
 
-Si hemos seguido todos los pasos hasta te tendría que salir un aviso que el que se vera a continuación de que se a realizado correctamente la instalacion.
+Si hemos seguido todos los pasos hasta te tendría que salir un aviso que el que se vera a continuación de que se a realizado correctamente la instalación.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress16.PNG?raw=true)
 
@@ -79,7 +79,7 @@ A continuación de eso tenemos que realizar como se llamara el domino que tiene 
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress17.PNG?raw=true)
 
-Con este paso final por fin se ha instalado el wordpress en local! Unicamente para poder ir al back_end tendríamos que inicar sesión en la pagina con el usuario Admin y su contraseña.
+Con este paso final por fin se ha instalado el wordpress en local! Únicamente para poder ir al back_end tendríamos que iniciar sesión en la pagina con el usuario Admin y su contraseña.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress18.PNG?raw=true) 
 
@@ -87,11 +87,11 @@ Comprobamos que el usuario y la contraseña funciona correctamente.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress18.PNG?raw=true)
 
-Y nos direccionaría a esta pagina como se puede ver en la barra donde se ve la url.
+Y nos direccionaría a esta página como se puede ver en la barra donde se ve la url.
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress20.PNG?raw=true)
 
-Como podemos en la base de datos dentro de usuarios el tipo de encriptado que usa wordpress es uno que esta bastante cifrado en MD5 basado en 128 bits y uno de sus usos es comprobar que algún archivo haya sido modificado. 
+Como podemos en la base de datos dentro de usuarios el tipo de encriptado que usa wordpress es uno que está bastante cifrado en MD5 basado en 128 bits y uno de sus usos es comprobar que algún archivo haya sido modificado. 
 
 ![](https://github.com/SergioHernandez25/UF3A4-wordpress/blob/main/wordpress21.PNG?raw=true)
 
@@ -103,11 +103,11 @@ Es cuando inicias sesión en un pagina web situado en el apartado de administrac
 
 ### Front end 
 
-Es la parte acabada de la pagina web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
+Es la parte acabada de la página web final que ve normalmente el usuario. Esta situado en la siguiente url http://localhost/wordpress
 
 ### Base de datos 
 
-Es un conjunto de datos coherente y accesible de uno o mas programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
+Es un conjunto de datos coherente y accesible de uno o más programas, que esto hace que puede ser extraída o actualizada. Y su ruta con el wordpress es http://localhost/phpmyadmin/server_databases.php
 
 ### htdocs 
 
